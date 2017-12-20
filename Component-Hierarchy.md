@@ -8,7 +8,7 @@
  - Workout Feed
  - Workout Stats/Totals
 # Add Workout
- * Entry Form
+ ### Entry Form
   - Distance/Duration
   - Workout Type/Time/Title
   - Description
