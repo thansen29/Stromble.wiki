@@ -1,7 +1,7 @@
 #  App
  - Navbar
  - MainPage
- - Footer
+ - Footer![](Main.png)
 #  SessionFormContainer
  - SessionForm
 # Dashboard
