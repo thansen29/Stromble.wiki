@@ -8,9 +8,10 @@
  - Workout Feed
  - Workout Stats/Totals
 # Add Workout
- - Distance/Duration
- - Workout Type/Time/Title
- - Description
+ *Entry Form
+  - Distance/Duration
+  - Workout Type/Time/Title
+  - Description
 # My Routes
  - View Routes
  - Create New Route
