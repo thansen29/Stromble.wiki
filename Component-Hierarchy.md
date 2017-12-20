@@ -2,7 +2,6 @@
  - Navbar
  - MainPage
  - Footer
-![](https://ibb.co/kYKcEm)
 #  SessionFormContainer
  - SessionForm
 # Dashboard
