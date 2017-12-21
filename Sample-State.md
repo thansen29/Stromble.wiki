@@ -38,7 +38,7 @@
               date: 12/20/17,
               time: 7:00am,
               description: "early wakeup run"
-             }              
+             },              
      Routes: {
            1: {
                id: 1,
@@ -50,9 +50,15 @@
               }
 
              }
-            }    
+            },
+
+    
     session: {
               id: 1,
               username: 'thansen29',
-             }
+             },
+    errors: {
+             login: ['Incorrect username/password combination'],
+             workoutForm: ['Some fields cannot be left blank']
+            }
 }
