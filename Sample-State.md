@@ -1,3 +1,4 @@
+
 {
   entities: {
      users: {
@@ -43,14 +44,8 @@
 
              }
             }    
-
     session: {
               id: 1,
               username: 'thansen29',
              }
- 
-
-
-
-
 }
