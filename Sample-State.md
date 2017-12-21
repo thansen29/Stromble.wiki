@@ -46,6 +46,7 @@
                end_point: 33W 8th Street, New York, NY 10018,
                distance: 3,
                unit: miles,
+               elevation,
                creation_date: 12/19/17
               }
 
