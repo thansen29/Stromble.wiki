@@ -3,20 +3,22 @@
      entities: {
 
         users: {
-            11: {
+            1: {
                  id: 1,
                  username: 'thansen29',
-                 password_digest: a123a1as5k3vn5i21didf
+                 workout_ids: [15, 16],
+                 route_ids: [1]
                 }
-            12: {
+            2: {
                  id: 2,
                  username: 'chansen139',
-                 password_digest: kjh123kjhffi12kjhcnmm
+                 workout_ids: [],
+                 route_ids: []
                 }
                },
      workouts: {
          15: {
-              id: 7,
+              id: 15,
               user_id: 1
               sport: run,
               title: Evening run,
@@ -29,7 +31,7 @@
               description: "new personal best!"
              },
          16: {
-              id: 7,
+              id: 16,
               user_id: 1
               sport: run,
               title: Morning run,
@@ -44,7 +46,7 @@
      Routes: {
            1: {
                id: 1,
-               user_id,
+               user_id 1,
                start_point: 22W 38th Street, New York, NY 10018,
                end_point: 33W 8th Street, New York, NY 10018,
                distance: 3,
@@ -58,11 +60,13 @@
 
     
     session: {
-              id: 1,
-              username: 'thansen29',
+              id: 1
              },
-    errors: {
-             login: ['Incorrect username/password combination'],
-             workoutForm: ['Some fields cannot be left blank']
-            }
+         ui: {
+       errors: {
+             sessionErrors: ['Incorrect username/password combination'],
+             workoutErrors: ['Some fields cannot be left blank'],
+               routeErrors: ['Invalid route']
+               }
+             }
 ```}
