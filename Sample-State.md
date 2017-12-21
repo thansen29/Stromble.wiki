@@ -64,4 +64,4 @@
              login: ['Incorrect username/password combination'],
              workoutForm: ['Some fields cannot be left blank']
             }
-}
+```}
