@@ -1,10 +1,8 @@
 # Users
-- id
 - username
 - password_digest
 
 # workouts
-- id
 - user_id
 - sport
 - title
@@ -17,7 +15,6 @@
 - description
 
 # Routes
-- id
 - user_id
 - start_point
 - end_point 
