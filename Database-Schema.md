@@ -18,6 +18,7 @@
 
 # Routes
 - id
+- user_id
 - start_point
 - end_point 
 - distance
