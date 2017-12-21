@@ -23,6 +23,7 @@
               distance: 3,
               unit: mile,
               duration: 0.5, (hours)
+              type: 'workout',
               date: 12/20/17,
               time: 7:00pm,
               description: "new personal best!"
@@ -35,6 +36,7 @@
               distance: 3,
               unit: mile,
               duration: 0.75, (hours)
+              type: 'workout',
               date: 12/20/17,
               time: 7:00am,
               description: "early wakeup run"
