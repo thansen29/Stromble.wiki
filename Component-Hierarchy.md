@@ -5,7 +5,7 @@
 #  SessionFormContainer
  - SessionForm
 # Dashboard
- - Workout Feed(container)
+ - Workout Feed
    - Workout Item
  - Workout Stats/Totals
 # Add Workout
