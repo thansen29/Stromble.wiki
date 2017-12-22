@@ -2,6 +2,8 @@
 - username
 - password_digest
 - session_token
+- fname
+- lname
 
 # workouts
 - user_id
