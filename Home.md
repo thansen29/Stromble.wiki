@@ -1,6 +1,8 @@
-[MVP List](https://github.com/thansen29/Stromble/wiki/MVP-List)
+[Component Hierarchy](https://github.com/thansen29/Stromble/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/thansen29/Stromble/wiki/Database-Schema)
+
+[MVP List](https://github.com/thansen29/Stromble/wiki/MVP-List)
 
 [Routes](https://github.com/thansen29/Stromble/wiki/Routes)
 
