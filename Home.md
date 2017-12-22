@@ -1,3 +1,5 @@
+# Stromble Proposal
+
 [Component Hierarchy](https://github.com/thansen29/Stromble/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/thansen29/Stromble/wiki/Database-Schema)
