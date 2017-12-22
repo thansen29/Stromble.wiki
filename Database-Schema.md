@@ -14,6 +14,7 @@
 - date
 - time
 - description
+- private(default false)
 
 # Routes
 - user_id
