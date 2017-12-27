@@ -4,6 +4,7 @@
 - session_token
 - fname
 - lname
+- birthday
 
 # workouts
 - user_id
