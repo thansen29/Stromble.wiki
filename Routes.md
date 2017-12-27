@@ -5,10 +5,11 @@
 /signup - display sign up form
 /dashboard - user's home page
 /workouts/new - create workouts
-/workouts/show (if i have time - shows directly after creation instead of view or dashboard)
-/workouts - view your workouts
+/workouts/show 
+/workouts - view your workouts (page to display all workouts cleanly in a table)
 /routes/new - create routes
 /routes - view routes
+/routes/show - show page for the route
 
 # API Endpoints
 
@@ -30,5 +31,4 @@ GET /api/routes - gets all routes for a user (index)
 GET /api/routes/new - display page to create new route (new)
 GET /api/routes/:id - shows the specific route (show)
 POST /api/routes - creates a new route (create)
-PATCH /api/routes/:id - edits a route (update)
 DELETE /api/routes/:id - deletes a route (destroy)
