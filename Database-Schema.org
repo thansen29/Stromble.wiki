@@ -1,0 +1,62 @@
+
+* Database Schema
+
+*** users
+
+| column name | data type | details |
+|---+---+-----|
+| id | integer | not null, primary key |
+| username| string | not null, indexed |
+| session_token | string | not null |
+| password_digest | string | not null |
+| fname | string | null |
+| lname | string | null |
+| birthday | date | null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+*** workouts
+
+| column name | data type | details |
+|---+---+-----|
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed |
+| sport | string | null |
+| title | string | null |
+| distance | float | null |
+| unit | string | null |
+| duration | string | null |
+| type | string | null |
+| description | text | null |
+| private | boolean | not null, default: false |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+*** routes
+
+| column name | data type | details |
+|---+---+-----|
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed |
+| title | string | not null |
+| start_point_lat | float | not null |
+| start_point_lng | float | not null |
+| end_point_lat | float | not null |
+| end_point_lng | float | not null |
+| distance | float | not null |
+| unit | string | not null |
+| elevation | string | not null |
+| private | boolean | not null, default: false |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
+
+# Routes
+- user_id
+- start_point
+- end_point 
+- distance
+- unit
+- elevation
+- creation_date
