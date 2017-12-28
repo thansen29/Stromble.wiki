@@ -6,7 +6,7 @@
 | column name | data type | details |
 |---+---+-----|
 | id | integer | not null, primary key |
-| username| string | not null, indexed |
+| email | string | not null, indexed |
 | session_token | string | not null |
 | password_digest | string | not null |
 | fname | string | null |
@@ -21,11 +21,11 @@
 |---+---+-----|
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key, indexed |
-| sport | string | null |
+| elevation | float | null |
+| sport | string | not null, default: Run |
 | title | string | null |
-| distance | float | null |
-| unit | string | null |
-| duration | string | null |
+| unit | string | not null, default: miles |
+| duration | time | not null, default: 1hr 0min 0s |
 | type | string | null |
 | description | text | null |
 | private | boolean | not null, default: false |
