@@ -21,11 +21,14 @@
 |---+---+-----|
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key, indexed |
-| elevation | float | null |
-| sport | string | not null, default: Run |
-| title | string | null |
-| unit | string | not null, default: miles |
+| distance | float | null |
+| distance_unit | string | not null, default: miles |
 | duration | time | not null, default: 1hr 0min 0s |
+| elevation | float | null |
+| elevation_unit | string | not null, default: feet |
+| sport | string | not null, default: Run |
+| date_time | datetime | not null |
+| title | string | not null |
 | type | string | null |
 | description | text | null |
 | private | boolean | not null, default: false |
@@ -44,19 +47,9 @@
 | end_point_lat | float | not null |
 | end_point_lng | float | not null |
 | distance | float | not null |
-| unit | string | not null |
-| elevation | string | not null |
+| distance_unit | string | not null, default: miles |
+| elevation_gain | string | not null |
+| elevation_unit | string | not null, default: feet |
 | private | boolean | not null, default: false |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
-
-
-# Routes
-- user_id
-- start_point
-- end_point 
-- distance
-- unit
-- elevation
-- creation_date
