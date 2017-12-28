@@ -5,11 +5,11 @@
 /signup - display sign up form
 /dashboard - user's home page
 /workouts/new - create workouts
-/workouts/show 
+/workouts/:id
 /workouts - view your workouts (page to display all workouts cleanly in a table)
 /routes/new - create routes
 /routes - view routes
-/routes/show - show page for the route
+/routes/:id - show page for the route
 
 # API Endpoints
 
