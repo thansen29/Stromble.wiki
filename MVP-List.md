@@ -35,4 +35,3 @@ Stromble, a Strava clone, is a social media application that allows users to tra
 - Friends will be able to view each others workouts, leave comments, and give 'kudos'(likes) to particular workouts.
 ### 10. Social Feed
 - The social feed will be intertwined with the workout feed. Social features will be readily available on user's  dashboard.
-- Bonus: Social Feed
