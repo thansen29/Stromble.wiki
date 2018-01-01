@@ -2,7 +2,6 @@
 # Frontend Routes
 
 /login - display log in form
-/signup - display sign up form
 /dashboard - user's home page
 /workouts/new - create workouts
 /workouts/:id
@@ -14,9 +13,12 @@
 # API Endpoints
 
 ## Users
-GET /api/users/new - login page (new)
 POST /api/users - create user (create)
 GET /api/users/:id - show/profile page (show)
+
+## Session
+POST api/session - log in (create)
+DELETE api/session - log out (destroy)
 
 ## Workouts
 GET /api/workouts - gets all workouts for a user (index)
