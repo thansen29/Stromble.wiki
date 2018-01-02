@@ -1,5 +1,7 @@
 Welcome to the stromble wiki!
 
+[Visit us here!](https://stromble.herokuapp.com)
+
 # Stromble Proposal
 
 [Component Hierarchy](https://github.com/thansen29/Stromble/wiki/Component-Hierarchy)
