@@ -1,6 +1,6 @@
 Welcome to the stromble wiki!
 
-[Visit us here!](https://stromble.herokuapp.com)
+[Visit us here!](http://stromble.herokuapp.com)
 
 # Stromble Proposal
 
